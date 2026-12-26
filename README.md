@@ -1,179 +1,84 @@
-<div align="center">
+<img src="./assets/kerala-contours.svg" width="100%" alt="Anson Joseph · Climate data, green finance and AI · Kottayam, Kerala, India">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:ff4b4b,100:00e676&height=200&section=header&text=Anson+Joseph&fontSize=65&fontColor=00e676&fontAlignY=38&desc=Climate%20AI%20%7C%20Web3%20%7C%20Civic%20Tech%20%7C%20Kottayam%2C%20Kerala&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+<p align="center">
+  <a href="#selected-projects">Selected projects</a> &nbsp; · &nbsp;
+  <a href="#project-directory">Project directory</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/anson-joseph-7861a8305/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://x.com/AnsonJo96106714">X</a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FF4B4B&center=true&vCenter=true&width=700&lines=NASA+Space+Apps+Challenge+Winner;Climate+AI+%7C+Multi-Hazard+Prediction;Web3+Builder+%7C+Base+Chain+%7C+DeFi;Green+Finance+%7C+Carbon+Markets;M.S.+Data+Analytics+%7C+Kerala%2C+India" alt="Typing SVG" />
+I’m Anson, an MSc Data Analytics student in Kerala. I build tools for people who need to check the evidence behind a claim. Can two satellite images tell us what changed in a rice field? Has the same carbon credit appeared in two records?
 
-<br/>
+I’m especially interested in **renewable energy markets, carbon accounting and the software behind both**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anson-joseph-7861a8305/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/AnsonJo96106714)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_ansonjoseph)
-[![Research](https://img.shields.io/badge/Research.out-FF6B35?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/research.out)
+## Selected projects
 
-<br/>
+### 01 &nbsp; [FLAGWA](https://github.com/ansonj-dev/Flagwa) · Reading Kerala’s wetlands with radar
 
-![Profile Views](https://komarev.com/ghpvc/?username=ansonj-dev&color=ff4b4b&style=flat-square&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/ansonj-dev?color=00e676&style=flat-square&logo=github)
+In Kuttanad, rice fields, canals and backwaters sit side by side. A change in radar brightness can reflect a change on the ground, or simply a different viewing angle. I built FLAGWA with my team for NASA Space Apps to help people tell the difference.
 
-</div>
+Start with a place, find NASA–ISRO NISAR observations, then check the orbit, geometry and processing history before comparing the images.
 
----
+[Explore the Kuttanad study](https://github.com/ansonj-dev/Flagwa#readme) &nbsp; · &nbsp; `Python` `React` `PostGIS`
 
-## 🛰️ About Me
+### 02 &nbsp; [TRIPLEES](https://github.com/ansonj-dev/TRIPLEES) · Checking carbon project records
 
-```python
-class AnsonJoseph:
-    username      = "ansonj-dev"
-    location      = "Kottayam, Kerala, India 🌴"
-    education     = "M.S. Data Analytics"
-    bio           = "Turning data into planetary-scale impact"
+What happens when two registry entries share a serial number? This research prototype flags the overlap and lets a reviewer trace it back to the source documents. The demo uses synthetic records.
 
-    currently     = [
-        "QUASAR   — NASA-winning multi-hazard climate AI platform",
-        "GrYEN    — India-first green finance intelligence system",
-        "HEMINSEN — Decentralized health for 1.2B underserved",
-        "FINSCI   — Decentralized sustainability crowdfunding"
-    ]
+[See the duplicate serial example](https://github.com/ansonj-dev/TRIPLEES/blob/main/docs/screenshots/04-registry-conflicts.png) &nbsp; · &nbsp; [Walk through the investigation](https://github.com/ansonj-dev/TRIPLEES#readme)
 
-    stack         = {
-        "AI/ML"   : ["TFT", "Random Forest", "Gemini Vision", "FastAPI", "Celery"],
-        "Web3"    : ["Base Chain", "Solidity", "Blockchain", "PWA", "Canvas API"],
-        "Frontend": ["Vue", "React", "HTML/CSS", "TypeScript", "JavaScript"],
-        "Data"    : ["Python", "PostgreSQL", "Supabase", "Docker"],
-        "Deploy"  : ["Vercel", "Railway", "GitHub Actions"]
-    }
+### 03 &nbsp; [QUASAR](https://github.com/ansonj-dev/QUASAR) · Early warning for seven hazards
 
-    interests     = ["Climate AI", "Carbon Markets", "Green Finance",
-                     "Civic Tech", "DeFi", "AgriTech", "Space Tech"]
+A forecasting prototype that brings weather, satellite and air quality data together to study risks ranging from floods to heatwaves. It builds on our second-place NASA Space Apps project.
 
-    achievements  = [
-        "🏆 NASA Space Apps Challenge Winner — QUASAR",
-        "🥈 NASA Space Apps 2nd Place — Climate Guardian",
-        "🌍 Building tools for underserved communities at scale"
-    ]
+[Explore the architecture](https://github.com/ansonj-dev/QUASAR#readme) &nbsp; · &nbsp; `Python` `FastAPI` `React`
 
-    fun_fact      = "I ship full brand identities before writing line one of code."
-```
+| Rank | Project | What you can explore |
+| :-- | :-- | :-- |
+| 04 | **[JëfPass](https://github.com/ansonj-dev/jefpass)** | Follow a repair job from agreed scope to completion and a Lightning payment receipt. [View the workbench](https://github.com/ansonj-dev/jefpass/blob/main/docs/screenshots/02-workbench.png) |
+| 05 | **[Nocturne](https://github.com/ansonj-dev/Nocturne)** | See how thin liquidity can make an agent pause a tokenized stock trade outside market hours. |
+| 06 | **[ORCHESTRA](https://github.com/ansonj-dev/ORCHESTRA--NEAR)** | Follow one AI agent hiring another, checking its work and rating the result on NEAR. |
+| 07 | **[Rube Relay](https://github.com/ansonj-dev/RUBE-RELAY)** | Build a machine that drops a ball into a basket. The server replays each solution with the same physics engine. |
 
----
+## Project directory
 
-## 🏆 Featured Projects
+**December 2026** &nbsp; [TradeRipple preview docs](https://github.com/ansonj-dev/traderipple-docs) trace changes in procurement evidence. [NIGHTWIRE](https://github.com/ansonj-dev/NIGHTWIRE-) puts you on a switchboard with a teammate. [Chakravyuh Siege](https://github.com/ansonj-dev/chakravyuh-siege) turns five rotating rings into a daily Reddit puzzle.
 
-<div align="center">
+<details>
+<summary><b>AI, data and developer tools</b> · 9 projects</summary>
 
-| 🛰️ [QUASAR](https://github.com/ansonj-dev/QUASAR) | 💚 [GrYEN](https://github.com/ansonj-dev/GrYEN) | 🏥 [HEMINSEN](https://github.com/ansonj-dev/HEMINSEN) |
-|:---:|:---:|:---:|
-| **NASA Space Apps Winner** | **India-First Green Finance AI** | **Decentralized Health Network** |
-| Living planetary nervous system — real-time multi-hazard AI early-warning platform | Unified personal finance + carbon footprint + AI life decisions | Blockchain-verified healthcare for 1.2 billion underserved people |
-| `Python` · `TFT` · `25+ APIs` | `Vue` · `AI` · `Carbon Tracking` | `JavaScript` · `Blockchain` · `PWA` |
+- [TXENT](https://github.com/ansonj-dev/TXENT) brings past incidents into Splunk investigations.
+- [DNASeed](https://github.com/ansonj-dev/DNA) explores dataset lineage and quality in DataHub.
+- [The Written Entity](https://github.com/ansonj-dev/The-Written-Entity) turns meeting recordings into tasks and follow-ups.
+- [Orchestra for WebMCP](https://github.com/ansonj-dev/Orchestra) runs metered agent tools in the browser.
+- [WalletX](https://github.com/ansonj-dev/Walletx) tracks AI credits across providers.
+- [Syncpact](https://github.com/ansonj-dev/Syncpact) lets recruiters interview a candidate’s AI agent.
+- [AUTOTRAIN](https://github.com/ansonj-dev/AUTOTRIAN) helps Reddit moderators review threats and automate enforcement.
+- [ROAST2IMPACT](https://github.com/ansonj-dev/ROAST2IMPACT) turns moderated audience feedback into creator events.
+- [VAATHIL](https://github.com/ansonj-dev/VAATHIL) manages library discovery and book requests.
 
-| 🌱 [FINSCI](https://github.com/ansonj-dev/Finsci) | 📚 [VAATHIL](https://github.com/ansonj-dev/VAATHIL) |
-|:---:|:---:|
-| **Decentralized Sustainability Crowdfunding** | **Smart Library Management** |
-| Bridging visionary sustainability projects with conscious global investors | Digital platform streamlining library resource management |
-| `TypeScript` · `DeFi` · `Web3` | `HTML` · `CSS` · `Full Stack` |
+</details>
 
-</div>
+<details>
+<summary><b>Finance, markets and payments</b> · 11 repositories</summary>
 
----
+- **Funding** &nbsp; [FINSCI](https://github.com/ansonj-dev/Finsci) explores sustainability crowdfunding on Solana Devnet. [Open Grant](https://github.com/ansonj-dev/open-grant-xo-migration) migrates grant logic to XO.
+- **Markets** &nbsp; [Flight Radar](https://github.com/ansonj-dev/Flight-Radar) tracks Solana liquidity flows. [SyncPact 2.0](https://github.com/ansonj-dev/Syncpact-2.0) simulates event contracts. [dreamDEX QA](https://github.com/ansonj-dev/dreamdex-perps-feedback-2026) documents testnet findings.
+- **Payments** &nbsp; [TabCash](https://github.com/ansonj-dev/tabcash) splits group expenses in satoshis. [WorkOrder](https://github.com/ansonj-dev/workorder-solidcash) prototypes delivery escrow. [Passage](https://github.com/ansonj-dev/passage) tests cross-chain swaps.
+- **Bitcoin Cash experiments** &nbsp; [Keyweave](https://github.com/ansonj-dev/keyweave) links Nostr and BCH identities. [FoldClaim](https://github.com/ansonj-dev/foldclaim) explores reward claims. [Second Chance](https://github.com/ansonj-dev/second-chance-xo) lets senders recover unclaimed gifts.
 
-## 🌍 Focus Areas
+</details>
 
-```
-🤖 Climate AI & Prediction Systems      ████████████████████  100%
-🏛️  Civic Tech for Communities          ████████████████████  100%
-🌱 Green Finance & Carbon Markets       ████████████████░░░░   80%
-⛓️  Web3 & Blockchain Applications      ███████████████░░░░░   75%
-🌾 AgriTech & Plant Intelligence        ██████████░░░░░░░░░░   50%
-```
+<details>
+<summary><b>More games and worlds</b> · 3 repositories</summary>
+
+- [NEON REVERIE](https://github.com/ansonj-dev/neon-reverse) is a multiplayer maze where players rely on memory and proximity to escape a loop. [Decentraland scene](https://github.com/ansonj-dev/NEON-REVERIE)
+- [VOIDBOUND](https://github.com/ansonj-dev/voidbound) turns a branching star chart into a game of risk and reward.
+
+</details>
 
 ---
 
-## 📊 GitHub Stats
+**Working on climate data or energy markets?** I’d love to compare notes, especially on how to make environmental claims easier to verify.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ansonj-dev&theme=dark&background=0d1117&border=0f3460&stroke=0f3460&ring=ff4b4b&fire=ff4b4b&currStreakNum=00e676&sideNums=c9d1d9&currStreakLabel=00e676&sideLabels=c9d1d9&dates=888888" />
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**AI / ML & Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Frontend / Web**
-
-![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-**Cloud & Deploy**
-
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white)
-
-**Web3**
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![Base](https://img.shields.io/badge/Base_Chain-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)
-
-</div>
-
----
-
-## 🌐 APIs Powering QUASAR
-
-> *25+ free public APIs integrated into a living planetary early-warning system:*
-
-`NASA TEMPO` · `NASA IMERG` · `NASA MERRA-2` · `NOAA GFS` · `OpenAQ` · `ECMWF` · `Copernicus` · `USGS` · `ESA Sentinel` · `FIRMS` · `GHSL` · `MODIS` · and more
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ansonj-dev&bg_color=0d1117&color=ff4b4b&line=00e676&point=0f3460&area=true&hide_border=true" width="100%" />
-</div>
-
----
-
-## 🎯 What I'm Working Toward
-
-- [ ] 🛰️ Deploy QUASAR as a production climate intelligence SaaS
-- [ ] 💚 Launch GrYEN as India's first green finance AI platform
-- [ ] 📄 Publish blockchain × carbon markets research paper
-- [ ] 🏅 Win more international hackathons
-- [ ] 🌍 Secure green finance internship in Europe / Asia
-- [ ] 🚀 Scale HEMINSEN for real community deployment
-
----
-
-## 💬 Quote I Build By
-
-> *"The best time to build climate tools was 10 years ago. The second best time is now — with AI."*
-
----
-
-<div align="center">
-
-**Let's connect and build something that matters 🌍**
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anson-joseph-7861a8305/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e676,50:ff4b4b,100:0f3460&height=120&section=footer" width="100%" />
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/anson-joseph-7861a8305/) &nbsp; · &nbsp; [Research.out](https://www.instagram.com/research.out) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/_ansonjoseph) &nbsp; · &nbsp; [All public repositories](https://github.com/ansonj-dev?tab=repositories)
