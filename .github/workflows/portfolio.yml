@@ -1,0 +1,28 @@
+name: Refresh public portfolio charts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 3 * * 1'
+permissions:
+  contents: write
+concurrency: portfolio-chart
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Read public repository metadata
+        run: node scripts/insights.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish changed chart only
+        run: |
+          git add assets/insights.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public portfolio chart'
+          git push origin HEAD:main

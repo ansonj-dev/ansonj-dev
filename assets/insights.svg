@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 410" width="1120" height="410">
+<title>Public repository breakdown and most recent default branch commit months</title>
+<style>text{fill:#f3f6ff;font-family:Arial,sans-serif;font-size:21px}.label{font-size:18px;letter-spacing:2px;fill:#a6b8dc;font-weight:bold}.small{font-size:17px;fill:#bccce7}
+@keyframes rise{from{transform:scaleY(.01)}}@keyframes grow{from{transform:scaleX(.01)}}.bar,.col{transform-box:fill-box;transform-origin:left bottom;animation:grow 1s ease-out both}.col{animation-name:rise}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1120" height="410" rx="22" fill="#0c1730"/><path d="M563 34V375" stroke="#334365"/>
+<text x="32" y="46" class="label">33 PUBLIC REPOS BY DOMAIN</text>
+<g transform="translate(32 96)"><text>Climate &amp; sustainability</text><rect x="254" y="-15" width="193" height="14" rx="7" fill="#223353"/><rect class="bar" x="254" y="-15" width="85.77777777777777" height="14" rx="7" fill="#59efc1"/><text x="477">4</text></g>
+<g transform="translate(32 143)"><text>Blockchain &amp; payments</text><rect x="254" y="-15" width="193" height="14" rx="7" fill="#223353"/><rect class="bar" x="254" y="-15" width="193" height="14" rx="7" fill="#c299ff"/><text x="477">9</text></g>
+<g transform="translate(32 190)"><text>AI &amp; data systems</text><rect x="254" y="-15" width="193" height="14" rx="7" fill="#223353"/><rect class="bar" x="254" y="-15" width="128.66666666666666" height="14" rx="7" fill="#67cdff"/><text x="477">6</text></g>
+<g transform="translate(32 237)"><text>Financial markets</text><rect x="254" y="-15" width="193" height="14" rx="7" fill="#223353"/><rect class="bar" x="254" y="-15" width="85.77777777777777" height="14" rx="7" fill="#ffbc70"/><text x="477">4</text></g>
+<g transform="translate(32 284)"><text>Games &amp; worlds</text><rect x="254" y="-15" width="193" height="14" rx="7" fill="#223353"/><rect class="bar" x="254" y="-15" width="128.66666666666666" height="14" rx="7" fill="#ff89ae"/><text x="477">6</text></g>
+<g transform="translate(32 331)"><text>Community &amp; operations</text><rect x="254" y="-15" width="193" height="14" rx="7" fill="#223353"/><rect class="bar" x="254" y="-15" width="85.77777777777777" height="14" rx="7" fill="#bdde74"/><text x="477">4</text></g>
+<text x="32" y="379" class="small">One primary domain per repository</text>
+<text x="603" y="46" class="label">LAST COMMIT BY MONTH</text>
+<path d="M603 297h460M603 197h460M603 97h460" stroke="#293958"/>
+<g text-anchor="middle"><rect class="col" x="623.125" y="265.3333333333333" height="31.666666666666668" width="30" rx="6" fill="#a596fc"/><text x="638.125" y="252.33333333333334">2</text><text class="small" x="638.125" y="326">Apr</text><text class="small" x="638.125" y="347">26</text></g>
+<g text-anchor="middle"><rect class="col" x="679.375" y="233.66666666666666" height="63.333333333333336" width="30" rx="6" fill="#a596fc"/><text x="694.375" y="220.66666666666666">4</text><text class="small" x="694.375" y="326">May</text><text class="small" x="694.375" y="347">26</text></g>
+<g text-anchor="middle"><rect class="col" x="735.625" y="281.1666666666667" height="15.833333333333334" width="30" rx="6" fill="#a596fc"/><text x="750.625" y="268.1666666666667">1</text><text class="small" x="750.625" y="326">Jun</text><text class="small" x="750.625" y="347">26</text></g>
+<g text-anchor="middle"><rect class="col" x="791.875" y="265.3333333333333" height="31.666666666666668" width="30" rx="6" fill="#a596fc"/><text x="806.875" y="252.33333333333334">2</text><text class="small" x="806.875" y="326">Aug</text><text class="small" x="806.875" y="347">26</text></g>
+<g text-anchor="middle"><rect class="col" x="848.125" y="217.83333333333331" height="79.16666666666667" width="30" rx="6" fill="#a596fc"/><text x="863.125" y="204.83333333333331">5</text><text class="small" x="863.125" y="326">Sep</text><text class="small" x="863.125" y="347">26</text></g>
+<g text-anchor="middle"><rect class="col" x="904.375" y="249.5" height="47.5" width="30" rx="6" fill="#a596fc"/><text x="919.375" y="236.5">3</text><text class="small" x="919.375" y="326">Oct</text><text class="small" x="919.375" y="347">26</text></g>
+<g text-anchor="middle"><rect class="col" x="960.625" y="107" height="190" width="30" rx="6" fill="#58ebc8"/><text x="975.625" y="94">12</text><text class="small" x="975.625" y="326">Nov</text><text class="small" x="975.625" y="347">26</text></g>
+<g text-anchor="middle"><rect class="col" x="1016.875" y="233.66666666666666" height="63.333333333333336" width="30" rx="6" fill="#a596fc"/><text x="1031.875" y="220.66666666666666">4</text><text class="small" x="1031.875" y="326">Dec</text><text class="small" x="1031.875" y="347">26</text></g>
+<text x="603" y="379" class="small">Repos grouped by latest default branch commit</text></svg>

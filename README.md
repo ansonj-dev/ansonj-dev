@@ -1,51 +1,111 @@
-<img src="./assets/kerala-contours.svg" width="100%" alt="Anson Joseph · Climate data, green finance and AI · Kottayam, Kerala, India">
+<img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/kerala-contours.svg" width="100%" alt="Anson Joseph • Climate data, green finance, blockchain and AI • Kerala, India">
 
 <p align="center">
-  <a href="#selected-projects">Selected projects</a> &nbsp; · &nbsp;
-  <a href="#project-directory">Project directory</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/anson-joseph-7861a8305/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://x.com/AnsonJo96106714">X</a>
+  <a href="#climate-and-green-finance"><b>🌏 Climate</b></a> &nbsp; · &nbsp;
+  <a href="#blockchain-and-payments"><b>⚡ Blockchain</b></a> &nbsp; · &nbsp;
+  <a href="#skills"><b>🧰 Skills</b></a> &nbsp; · &nbsp;
+  <a href="#portfolio-insights"><b>📊 Insights</b></a> &nbsp; · &nbsp;
+  <a href="#more-projects"><b>🎮 More projects</b></a>
 </p>
 
-I’m Anson, an MSc Data Analytics student in Kerala. I build tools for people who need to check the evidence behind a claim. Can two satellite images tell us what changed in a rice field? Has the same carbon credit appeared in two records?
+I’m **Anson**, an MSc Data Analytics student from Kerala, India. I build tools that help people read satellite data, check carbon project records and trace payments.
 
-I’m especially interested in **renewable energy markets, carbon accounting and the software behind both**.
+My main interest is **climate and green finance**, especially renewable energy markets. My second focus is **blockchain**. I’m interested in where the two meet — what can a digital record prove about a project, and what still needs to be checked in the field?
 
-## Selected projects
+[LinkedIn](https://www.linkedin.com/in/anson-joseph-7861a8305/) &nbsp; / &nbsp; [X](https://x.com/AnsonJo96106714) &nbsp; / &nbsp; [Research.out](https://www.instagram.com/research.out) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/_ansonjoseph)
 
-### 01 &nbsp; [FLAGWA](https://github.com/ansonj-dev/Flagwa) · Reading Kerala’s wetlands with radar
+## Climate and green finance
 
-In Kuttanad, rice fields, canals and backwaters sit side by side. A change in radar brightness can reflect a change on the ground, or simply a different viewing angle. I built FLAGWA with my team for NASA Space Apps to help people tell the difference.
+### 🛰️ 01 &nbsp; [FLAGWA](https://github.com/ansonj-dev/Flagwa) · Earth observation
 
-Start with a place, find NASA–ISRO NISAR observations, then check the orbit, geometry and processing history before comparing the images.
+**Did the water move, or did the satellite see it from a different angle?**
 
-[Explore the Kuttanad study](https://github.com/ansonj-dev/Flagwa#readme) &nbsp; · &nbsp; `Python` `React` `PostGIS`
+In Kuttanad, Kerala, rice fields sit alongside canals and backwaters. For NASA Space Apps, my team built a radar explorer that helps people compare NASA–ISRO NISAR observations before drawing conclusions about changes on the ground.
 
-### 02 &nbsp; [TRIPLEES](https://github.com/ansonj-dev/TRIPLEES) · Checking carbon project records
+[Explore Kuttanad](https://github.com/ansonj-dev/Flagwa#readme) &nbsp; · &nbsp; `Radar imagery` `FastAPI` `PostGIS` `React`
 
-What happens when two registry entries share a serial number? This research prototype flags the overlap and lets a reviewer trace it back to the source documents. The demo uses synthetic records.
+### 🌿 02 &nbsp; [TRIPLEES](https://github.com/ansonj-dev/TRIPLEES) · Carbon markets
 
-[See the duplicate serial example](https://github.com/ansonj-dev/TRIPLEES/blob/main/docs/screenshots/04-registry-conflicts.png) &nbsp; · &nbsp; [Walk through the investigation](https://github.com/ansonj-dev/TRIPLEES#readme)
+Two carbon credit records share a serial number. A reviewer needs to find out why. TRIPLEES flags the overlap and links it to the original documents. The prototype uses synthetic examples to show how an investigation works.
 
-### 03 &nbsp; [QUASAR](https://github.com/ansonj-dev/QUASAR) · Early warning for seven hazards
+[Inspect the duplicate records](https://github.com/ansonj-dev/TRIPLEES/blob/main/docs/screenshots/04-registry-conflicts.png) &nbsp; · &nbsp; `Data quality` `Document analysis` `Testnet`
 
-A forecasting prototype that brings weather, satellite and air quality data together to study risks ranging from floods to heatwaves. It builds on our second-place NASA Space Apps project.
+| Project | What I explored |
+| :-- | :-- |
+| 🌦️ **03 · [QUASAR](https://github.com/ansonj-dev/QUASAR)** | Combining satellite, weather and air quality data for early warnings across seven hazards. Built on our second-place NASA Space Apps project. |
+| 🌱 **[FINSCI](https://github.com/ansonj-dev/Finsci)** | Tracking contributions to sustainability projects on Solana Devnet. |
 
-[Explore the architecture](https://github.com/ansonj-dev/QUASAR#readme) &nbsp; · &nbsp; `Python` `FastAPI` `React`
+## Blockchain and payments
 
-| Rank | Project | What you can explore |
-| :-- | :-- | :-- |
-| 04 | **[JëfPass](https://github.com/ansonj-dev/jefpass)** | Follow a repair job from agreed scope to completion and a Lightning payment receipt. [View the workbench](https://github.com/ansonj-dev/jefpass/blob/main/docs/screenshots/02-workbench.png) |
-| 05 | **[Nocturne](https://github.com/ansonj-dev/Nocturne)** | See how thin liquidity can make an agent pause a tokenized stock trade outside market hours. |
-| 06 | **[ORCHESTRA](https://github.com/ansonj-dev/ORCHESTRA--NEAR)** | Follow one AI agent hiring another, checking its work and rating the result on NEAR. |
-| 07 | **[Rube Relay](https://github.com/ansonj-dev/RUBE-RELAY)** | Build a machine that drops a ball into a basket. The server replays each solution with the same physics engine. |
+### ⚡ 04 &nbsp; [JëfPass](https://github.com/ansonj-dev/jefpass) · Bitcoin Lightning
 
-## Project directory
+A repair technician and a customer agree on a job. When the work is finished, the technician can keep the scope, completion record and payment receipt together. JëfPass connects those steps using Lightning and Nostr.
 
-**December 2026** &nbsp; [TradeRipple preview docs](https://github.com/ansonj-dev/traderipple-docs) trace changes in procurement evidence. [NIGHTWIRE](https://github.com/ansonj-dev/NIGHTWIRE-) puts you on a switchboard with a teammate. [Chakravyuh Siege](https://github.com/ansonj-dev/chakravyuh-siege) turns five rotating rings into a daily Reddit puzzle.
+### 🟣 05 &nbsp; [Nocturne](https://github.com/ansonj-dev/Nocturne) · Market data and AI
+
+A market can be open while buyers and sellers are scarce. Nocturne checks liquidity and trading costs to help an automated agent decide when to pause a tokenized stock trade.
+
+### 🔷 06 &nbsp; [ORCHESTRA](https://github.com/ansonj-dev/ORCHESTRA--NEAR) · AI agents on NEAR
+
+One agent finds another, hires it for a task, checks the result and rates the service. The marketplace makes each step visible.
+
+### Where the disciplines meet
+
+| [Carbon markets × data quality](https://github.com/ansonj-dev/TRIPLEES) | [Skilled work × digital payments](https://github.com/ansonj-dev/jefpass) |
+| :--: | :--: |
+| [![TRIPLEES registry comparison](https://raw.githubusercontent.com/ansonj-dev/TRIPLEES/main/docs/screenshots/04-registry-conflicts.png)](https://github.com/ansonj-dev/TRIPLEES/blob/main/docs/screenshots/04-registry-conflicts.png) | [![JëfPass technician workbench](https://raw.githubusercontent.com/ansonj-dev/jefpass/main/docs/screenshots/02-workbench.png)](https://github.com/ansonj-dev/jefpass/blob/main/docs/screenshots/02-workbench.png) |
+| Trace a flagged credit to its source. | Match a payment to a completed job. |
 
 <details>
-<summary><b>AI, data and developer tools</b> · 9 projects</summary>
+<summary><b>🟠 Bitcoin Cash lab</b> · 7 payment and contract experiments</summary>
+
+- [TabCash](https://github.com/ansonj-dev/tabcash) splits shared expenses and reduces the number of repayments.
+- [WorkOrder](https://github.com/ansonj-dev/workorder-solidcash) explores delivery escrow for independent makers.
+- [Second Chance](https://github.com/ansonj-dev/second-chance-xo) lets a sender recover an unclaimed gift after a delay.
+- [Keyweave](https://github.com/ansonj-dev/keyweave) links a Nostr identity to a Bitcoin Cash address.
+- [FoldClaim](https://github.com/ansonj-dev/foldclaim) tracks claims against a shared reward pool.
+- [Passage](https://github.com/ansonj-dev/passage) tests swaps between two chains.
+- [Open Grant](https://github.com/ansonj-dev/open-grant-xo-migration) explores moving grant contracts to XO.
+
+</details>
+
+<details>
+<summary><b>🟡 More financial markets projects</b> · Solana, event contracts and testing</summary>
+
+- [Flight Radar](https://github.com/ansonj-dev/Flight-Radar) follows changes in liquidity on Solana. [Watch the demo](https://youtu.be/hgsjMPrYwXE)
+- [SyncPact 2.0](https://github.com/ansonj-dev/Syncpact-2.0) simulates event contracts on a test network.
+- [dreamDEX QA](https://github.com/ansonj-dev/dreamdex-perps-feedback-2026) documents reproducible testnet issues.
+
+</details>
+
+## Skills
+
+<img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/skills.svg" width="100%" alt="Data analysis with Python, R, SQL and PostGIS. Backend and AI with FastAPI, Node.js, MCP and Splunk. Web apps with TypeScript, React, Next.js and Tailwind CSS. Blockchain with CashScript, Lightning, NEAR and Solana. PostgreSQL, Supabase, Docker and Cloudflare.">
+
+**See the skills in practice** &nbsp; [Spatial analysis](https://github.com/ansonj-dev/Flagwa) · [Incident investigation](https://github.com/ansonj-dev/TXENT) · [Data lineage](https://github.com/ansonj-dev/DNA) · [Smart contracts](https://github.com/ansonj-dev/workorder-solidcash) · [Physics simulation](https://github.com/ansonj-dev/RUBE-RELAY)
+
+## Portfolio insights
+
+<img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/insights.svg" width="100%" alt="Public repositories by primary domain and month of their latest default branch commit. Blockchain and payments is the largest group.">
+
+## More projects
+
+### 🎮 07 &nbsp; [Rube Relay](https://github.com/ansonj-dev/RUBE-RELAY) · Physics and game design
+
+Get a red ball into a basket with a handful of machine parts. Build a solution, share it on Reddit and see if someone else can solve it. The server replays each attempt using the same physics engine.
+
+<details>
+<summary><b>🩷 Games and virtual worlds</b> · switchboards, puzzles and multiplayer mazes</summary>
+
+- [NIGHTWIRE](https://github.com/ansonj-dev/NIGHTWIRE-) puts two players on a city switchboard to route calls together.
+- [Chakravyuh Siege](https://github.com/ansonj-dev/chakravyuh-siege) challenges players to line up five rotating rings in a daily Reddit puzzle.
+- [NEON REVERIE](https://github.com/ansonj-dev/neon-reverse) is a multiplayer maze where players rely on memory and proximity to escape a loop. [Decentraland scene](https://github.com/ansonj-dev/NEON-REVERIE)
+- [VOIDBOUND](https://github.com/ansonj-dev/voidbound) turns a branching star chart into a game of risk and reward.
+
+</details>
+
+<details>
+<summary><b>🔵 AI and data systems</b> · 6 projects</summary>
 
 - [TXENT](https://github.com/ansonj-dev/TXENT) brings past incidents into Splunk investigations.
 - [DNASeed](https://github.com/ansonj-dev/DNA) explores dataset lineage and quality in DataHub.
@@ -53,32 +113,21 @@ A forecasting prototype that brings weather, satellite and air quality data toge
 - [Orchestra for WebMCP](https://github.com/ansonj-dev/Orchestra) runs metered agent tools in the browser.
 - [WalletX](https://github.com/ansonj-dev/Walletx) tracks AI credits across providers.
 - [Syncpact](https://github.com/ansonj-dev/Syncpact) lets recruiters interview a candidate’s AI agent.
+
+</details>
+
+<details>
+<summary><b>🟢 Community and operations</b> · 4 repositories</summary>
+
+- [TradeRipple](https://github.com/ansonj-dev/traderipple-docs) documents a Jira preview for tracing how new evidence affects procurement decisions.
 - [AUTOTRAIN](https://github.com/ansonj-dev/AUTOTRIAN) helps Reddit moderators review threats and automate enforcement.
 - [ROAST2IMPACT](https://github.com/ansonj-dev/ROAST2IMPACT) turns moderated audience feedback into creator events.
 - [VAATHIL](https://github.com/ansonj-dev/VAATHIL) manages library discovery and book requests.
 
 </details>
 
-<details>
-<summary><b>Finance, markets and payments</b> · 11 repositories</summary>
-
-- **Funding** &nbsp; [FINSCI](https://github.com/ansonj-dev/Finsci) explores sustainability crowdfunding on Solana Devnet. [Open Grant](https://github.com/ansonj-dev/open-grant-xo-migration) migrates grant logic to XO.
-- **Markets** &nbsp; [Flight Radar](https://github.com/ansonj-dev/Flight-Radar) tracks Solana liquidity flows. [SyncPact 2.0](https://github.com/ansonj-dev/Syncpact-2.0) simulates event contracts. [dreamDEX QA](https://github.com/ansonj-dev/dreamdex-perps-feedback-2026) documents testnet findings.
-- **Payments** &nbsp; [TabCash](https://github.com/ansonj-dev/tabcash) splits group expenses in satoshis. [WorkOrder](https://github.com/ansonj-dev/workorder-solidcash) prototypes delivery escrow. [Passage](https://github.com/ansonj-dev/passage) tests cross-chain swaps.
-- **Bitcoin Cash experiments** &nbsp; [Keyweave](https://github.com/ansonj-dev/keyweave) links Nostr and BCH identities. [FoldClaim](https://github.com/ansonj-dev/foldclaim) explores reward claims. [Second Chance](https://github.com/ansonj-dev/second-chance-xo) lets senders recover unclaimed gifts.
-
-</details>
-
-<details>
-<summary><b>More games and worlds</b> · 3 repositories</summary>
-
-- [NEON REVERIE](https://github.com/ansonj-dev/neon-reverse) is a multiplayer maze where players rely on memory and proximity to escape a loop. [Decentraland scene](https://github.com/ansonj-dev/NEON-REVERIE)
-- [VOIDBOUND](https://github.com/ansonj-dev/voidbound) turns a branching star chart into a game of risk and reward.
-
-</details>
-
 ---
 
-**Working on climate data or energy markets?** I’d love to compare notes, especially on how to make environmental claims easier to verify.
+**Building something in climate tech, renewable energy or blockchain?** I’d love to hear what you’re working on.
 
-[LinkedIn](https://www.linkedin.com/in/anson-joseph-7861a8305/) &nbsp; · &nbsp; [Research.out](https://www.instagram.com/research.out) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/_ansonjoseph) &nbsp; · &nbsp; [All public repositories](https://github.com/ansonj-dev?tab=repositories)
+[Connect on LinkedIn](https://www.linkedin.com/in/anson-joseph-7861a8305/) &nbsp; · &nbsp; [Browse all public repositories](https://github.com/ansonj-dev?tab=repositories)
