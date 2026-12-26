@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/kerala-contours.svg" width="100%" alt="Anson Joseph • Climate data, green finance, blockchain and AI • Kerala, India">
+<img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/5284ccece120d8e360e6825fff005498b95b317a/assets/kerala-contours.svg" width="100%" alt="Anson Joseph • Climate data, green finance, blockchain and AI • Kerala, India">
 
 <p align="center">
   <a href="#climate-and-green-finance"><b>Climate</b></a> &nbsp; · &nbsp;
