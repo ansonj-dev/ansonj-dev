@@ -1,18 +1,18 @@
 <img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/kerala-contours.svg" width="100%" alt="Anson Joseph • Climate data, green finance, blockchain and AI • Kerala, India">
 
 <p align="center">
-  <a href="#climate-and-green-finance"><b>🌏 Climate</b></a> &nbsp; · &nbsp;
-  <a href="#blockchain-and-payments"><b>⚡ Blockchain</b></a> &nbsp; · &nbsp;
-  <a href="#skills"><b>🧰 Skills</b></a> &nbsp; · &nbsp;
-  <a href="#portfolio-insights"><b>📊 Insights</b></a> &nbsp; · &nbsp;
-  <a href="#more-projects"><b>🎮 More projects</b></a>
+  <a href="#climate-and-green-finance"><b>Climate</b></a> &nbsp; · &nbsp;
+  <a href="#blockchain-and-payments"><b>Blockchain</b></a> &nbsp; · &nbsp;
+  <a href="#skills"><b>Skills</b></a> &nbsp; · &nbsp;
+  <a href="#portfolio-insights"><b>Insights</b></a> &nbsp; · &nbsp;
+  <a href="#more-projects"><b>More projects</b></a>
 </p>
 
-I’m **Anson**, an MSc Data Analytics student from Kerala, India. I build tools that help people read satellite data, check carbon project records and trace payments.
+I’m **Anson**, an MSc Data Analytics student in Kerala, India. I build software for climate research and green finance. My second focus is blockchain, especially how people can verify payments and environmental records.
 
-My main interest is **climate and green finance**, especially renewable energy markets. My second focus is **blockchain**. I’m interested in where the two meet — what can a digital record prove about a project, and what still needs to be checked in the field?
+**Currently exploring** how satellite observations and carbon credit records can help people evaluate renewable energy and restoration projects.
 
-[LinkedIn](https://www.linkedin.com/in/anson-joseph-7861a8305/) &nbsp; / &nbsp; [X](https://x.com/AnsonJo96106714) &nbsp; / &nbsp; [Research.out](https://www.instagram.com/research.out) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/_ansonjoseph)
+<p align="center"><a href="https://www.linkedin.com/in/anson-joseph-7861a8305/"><img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/linkedin.svg" width="19" height="19" alt=""> LinkedIn</a> &nbsp; · &nbsp; <a href="https://x.com/AnsonJo96106714"><img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/x.svg" width="19" height="19" alt=""> X</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/research.out"><img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/instagram.svg" width="19" height="19" alt=""> Research.out</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/_ansonjoseph"><img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/instagram.svg" width="19" height="19" alt=""> Instagram</a></p>
 
 ## Climate and green finance
 
@@ -28,7 +28,7 @@ In Kuttanad, Kerala, rice fields sit alongside canals and backwaters. For NASA S
 
 Two carbon credit records share a serial number. A reviewer needs to find out why. TRIPLEES flags the overlap and links it to the original documents. The prototype uses synthetic examples to show how an investigation works.
 
-[Inspect the duplicate records](https://github.com/ansonj-dev/TRIPLEES/blob/main/docs/screenshots/04-registry-conflicts.png) &nbsp; · &nbsp; `Data quality` `Document analysis` `Testnet`
+[Explore the investigation workflow](https://github.com/ansonj-dev/TRIPLEES#readme) &nbsp; · &nbsp; `Data quality` `Document analysis` `Testnet`
 
 | Project | What I explored |
 | :-- | :-- |
@@ -51,10 +51,11 @@ One agent finds another, hires it for a task, checks the result and rates the se
 
 ### Where the disciplines meet
 
-| [Carbon markets × data quality](https://github.com/ansonj-dev/TRIPLEES) | [Skilled work × digital payments](https://github.com/ansonj-dev/jefpass) |
-| :--: | :--: |
-| [![TRIPLEES registry comparison](https://raw.githubusercontent.com/ansonj-dev/TRIPLEES/main/docs/screenshots/04-registry-conflicts.png)](https://github.com/ansonj-dev/TRIPLEES/blob/main/docs/screenshots/04-registry-conflicts.png) | [![JëfPass technician workbench](https://raw.githubusercontent.com/ansonj-dev/jefpass/main/docs/screenshots/02-workbench.png)](https://github.com/ansonj-dev/jefpass/blob/main/docs/screenshots/02-workbench.png) |
-| Trace a flagged credit to its source. | Match a payment to a completed job. |
+| Question | Projects |
+| :-- | :-- |
+| What changed on the ground, and what evidence supports a carbon claim? | [FLAGWA](https://github.com/ansonj-dev/Flagwa) + [TRIPLEES](https://github.com/ansonj-dev/TRIPLEES) |
+| How can a community trace contributions to a sustainability project? | [FINSCI](https://github.com/ansonj-dev/Finsci) |
+| How can two people match a digital payment to work completed offline? | [JëfPass](https://github.com/ansonj-dev/jefpass) · [Try the demo](https://jefpass.ansonjoseph811.workers.dev) |
 
 <details>
 <summary><b>🟠 Bitcoin Cash lab</b> · 7 payment and contract experiments</summary>
@@ -80,13 +81,15 @@ One agent finds another, hires it for a task, checks the result and rates the se
 
 ## Skills
 
-<img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/skills.svg" width="100%" alt="Data analysis with Python, R, SQL and PostGIS. Backend and AI with FastAPI, Node.js, MCP and Splunk. Web apps with TypeScript, React, Next.js and Tailwind CSS. Blockchain with CashScript, Lightning, NEAR and Solana. PostgreSQL, Supabase, Docker and Cloudflare.">
+<img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/skills.svg" width="100%" alt="Python, R, pandas, PostgreSQL, FastAPI, Node.js, Supabase, Git, TypeScript, React, Next.js, Tailwind CSS, Bitcoin, Bitcoin Cash, NEAR, Solana, Docker, Cloudflare, GitHub and GitHub Actions">
 
 **See the skills in practice** &nbsp; [Spatial analysis](https://github.com/ansonj-dev/Flagwa) · [Incident investigation](https://github.com/ansonj-dev/TXENT) · [Data lineage](https://github.com/ansonj-dev/DNA) · [Smart contracts](https://github.com/ansonj-dev/workorder-solidcash) · [Physics simulation](https://github.com/ansonj-dev/RUBE-RELAY)
 
 ## Portfolio insights
 
 <img src="https://raw.githubusercontent.com/ansonj-dev/ansonj-dev/main/assets/insights.svg" width="100%" alt="Public repositories by primary domain and month of their latest default branch commit. Blockchain and payments is the largest group.">
+
+[Chart refresh history](https://github.com/ansonj-dev/ansonj-dev/actions/workflows/portfolio.yml) · [Browse repositories by update date](https://github.com/ansonj-dev?tab=repositories&sort=updated)
 
 ## More projects
 
@@ -128,6 +131,6 @@ Get a red ball into a basket with a handful of machine parts. Build a solution, 
 
 ---
 
-**Building something in climate tech, renewable energy or blockchain?** I’d love to hear what you’re working on.
+**Let’s collaborate** on satellite data analysis, renewable energy markets or tools for verifying carbon claims. I’m also interested in hackathon teams working on blockchain and public data.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/anson-joseph-7861a8305/) &nbsp; · &nbsp; [Browse all public repositories](https://github.com/ansonj-dev?tab=repositories)
